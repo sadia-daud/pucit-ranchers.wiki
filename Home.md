@@ -32,5 +32,17 @@ Rancher is an open-source container management platform that simplifies the depl
 **CI/CD Integration**: Rancher integrates seamlessly with CI/CD tools, allowing teams to automate the delivery of containerized applications across their Kubernetes environments.
 
 **Security and Compliance**: Rancher provides advanced security features, such as vulnerability scanning, and ensures that your Kubernetes clusters adhere to compliance requirements.
+for more information visit https://www.rancher.com/
+
+**why use rancher** 
+
+Simplifies Kubernetes Management: Rancher abstracts Kubernetes complexities, making it easier for both developers and operations teams to work with Kubernetes at scale.
+Multi-cloud Support: Rancher supports managing clusters across different environments—on-prem, cloud, or hybrid—giving flexibility in deployment choices.
+Centralized Control: Rancher offers a centralized control plane to manage all your Kubernetes clusters, reducing operational overhead.
+Improves Security: With features like RBAC, network policies, and security scanning, Rancher enhances security for your containerized applications and infrastructure.
+
+
+**getting started with rancher** 
+
 
 
