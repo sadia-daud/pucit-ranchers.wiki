@@ -1,4 +1,4 @@
-**welcome to the pucit/rancher  :** 
+** welcome to the pucit/rancher  :** 
 
 Rancher is an open-source platform designed to manage and orchestrate Kubernetes clusters across any environment—on-premises, in the cloud, or hybrid. It simplifies deploying, managing, and scaling containerized applications with Kubernetes, offering a unified interface for multi-cluster management, built-in monitoring, logging, and role-based access control (RBAC). Rancher supports developers and operators with tools for seamless integration, easy cluster management, and secure application deployment.
  
@@ -17,7 +17,7 @@ Rancher is an open-source platform designed to manage and orchestrate Kubernetes
 ******About rancher****** 
 Rancher is an open-source container management platform that simplifies the deployment, management, and scaling of Kubernetes clusters across any environment. It provides a unified control plane for managing multi-cluster Kubernetes infrastructures, whether on-premises, in the cloud, or hybrid environments. Rancher abstracts the complexities of Kubernetes, offering an easy-to-use interface that helps both developers and operators deploy, monitor, and scale containerized applications efficiently. With built-in features like centralized logging, monitoring, role-based access control (RBAC), and integration with CI/CD pipelines, Rancher streamlines Kubernetes management and enhances security, enabling organizations to accelerate their containerized application workloads. 
 
-******key features of ranche**r**** 
+******key features of rancher****** 
 
 **Multi-Cluster Management**: Rancher allows you to manage multiple Kubernetes clusters, no matter where they are hosted—whether on your local data center, cloud providers like AWS, Azure, or Google Cloud, or in hybrid setups.
 
